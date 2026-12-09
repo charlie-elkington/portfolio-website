@@ -1,8 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
 
 :root {
-    --base-colour: #ffffff;
-    --text-clolor: #000000;
+    --base-colour: #f8f4f3;
+    --text-colour: #000000;
+    --link-colour: #0000ff;
+    --background-colour: #f0eae8;
+    --backrougnd-colour-darker: #4b4746; 
 }
 
 * {
@@ -16,3 +20,46 @@ html {
     color: var(--text-clolor);
 }
 
+body {
+    padding: 1em;
+    background-color: var(--base-colour);
+}
+
+h1, h2, h3 {
+    font-family: Merriweather, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav {
+    margin: 1em auto 3em auto;
+    width: min(1000px, 100%);
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 2em;
+}
+
+nav li:first-child {
+    margin-right: auto;
+    font-family: Oswald;
+    font-weight: bold;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-colour);
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: var(--link-colour) ;
+}
+header, section {
+    margin: 2em auto;
+    width: min(75em, 100%);
+    background-color: var(--background-colour);
+    padding: min(2em, 15%);
+    border-radius: 1em;
+}
