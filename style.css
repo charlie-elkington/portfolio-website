@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+:root {
+    --base-colour: #ffffff;
+    --text-clolor: #000000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: Oswald, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-clolor);
+}
+
